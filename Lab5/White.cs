@@ -18,7 +18,7 @@ namespace Lab5
                     if (matrix[i, j] > 0)
                     {
                         average += matrix[i, j];
-                        count++;
+                        count++; 
                     }
                 }
             }
